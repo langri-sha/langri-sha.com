@@ -46,7 +46,7 @@ source = "dagger.io/js/vitest"
 source = "github.com/langri-sha/dagger/actionlint@v2.4.1"
 
 [modules.web]
-source = "github.com/langri-sha/dagger/next@v2.4.1"
+source = "github.com/langri-sha/dagger/next@v2.5.0"
 
   [modules.web.settings]
   app = "apps/web"
@@ -56,7 +56,7 @@ source = "github.com/langri-sha/dagger/next@v2.4.1"
   skip = [ "builds" ]
 
 [modules.voice-editor]
-source = "github.com/langri-sha/dagger/next@v2.4.1"
+source = "github.com/langri-sha/dagger/next@v2.5.0"
 
   [modules.voice-editor.settings]
   app = "apps/voice-editor"
@@ -66,7 +66,7 @@ source = "github.com/langri-sha/dagger/next@v2.4.1"
   skip = [ "builds" ]
 
 [modules.preview-router-image]
-source = "github.com/langri-sha/dagger/nginx@v2.4.1"
+source = "github.com/langri-sha/dagger/nginx@v2.5.0"
 
   [modules.preview-router-image.settings]
   context = "apps/preview"
@@ -76,7 +76,7 @@ source = "github.com/langri-sha/dagger/nginx@v2.4.1"
   skip = [ "config", "responses" ]
 
 [modules.posthog-proxy-image]
-source = "github.com/langri-sha/dagger/nginx@v2.4.1"
+source = "github.com/langri-sha/dagger/nginx@v2.5.0"
 
   [modules.posthog-proxy-image.settings]
   context = "apps/posthog"
@@ -86,7 +86,7 @@ source = "github.com/langri-sha/dagger/nginx@v2.4.1"
   skip = [ "config", "responses" ]
 
 [modules.web-image]
-source = "github.com/langri-sha/dagger/nginx@v2.4.1"
+source = "github.com/langri-sha/dagger/nginx@v2.5.0"
 
   [modules.web-image.settings]
   context = "apps/web"
@@ -98,7 +98,7 @@ source = "github.com/langri-sha/dagger/nginx@v2.4.1"
   skip = [ "config", "responses" ]
 
 [modules.voice-editor-image]
-source = "github.com/langri-sha/dagger/nginx@v2.4.1"
+source = "github.com/langri-sha/dagger/nginx@v2.5.0"
 
   [modules.voice-editor-image.settings]
   context = "apps/voice-editor"
