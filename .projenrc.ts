@@ -50,17 +50,17 @@ const project = new Project({
           },
         },
         web: {
-          source: 'github.com/langri-sha/dagger/next@v2.4.1',
+          source: 'github.com/langri-sha/dagger/next@v2.5.0',
           settings: { app: 'apps/web', outDir: 'dist' },
           check: { skip: ['builds'] },
         },
         'voice-editor': {
-          source: 'github.com/langri-sha/dagger/next@v2.4.1',
+          source: 'github.com/langri-sha/dagger/next@v2.5.0',
           settings: { app: 'apps/voice-editor', outDir: 'dist' },
           check: { skip: ['builds'] },
         },
         'preview-router-image': {
-          source: 'github.com/langri-sha/dagger/nginx@v2.4.1',
+          source: 'github.com/langri-sha/dagger/nginx@v2.5.0',
           settings: {
             context: 'apps/preview',
             spec: 'apps/preview/nginx.json',
@@ -68,7 +68,7 @@ const project = new Project({
           check: { skip: ['config', 'responses'] },
         },
         'posthog-proxy-image': {
-          source: 'github.com/langri-sha/dagger/nginx@v2.4.1',
+          source: 'github.com/langri-sha/dagger/nginx@v2.5.0',
           settings: {
             context: 'apps/posthog',
             spec: 'apps/posthog/nginx.json',
@@ -76,7 +76,7 @@ const project = new Project({
           check: { skip: ['config', 'responses'] },
         },
         'web-image': {
-          source: 'github.com/langri-sha/dagger/nginx@v2.4.1',
+          source: 'github.com/langri-sha/dagger/nginx@v2.5.0',
           settings: {
             context: 'apps/web',
             spec: 'apps/web/nginx.json',
@@ -86,7 +86,7 @@ const project = new Project({
           check: { skip: ['config', 'responses'] },
         },
         'voice-editor-image': {
-          source: 'github.com/langri-sha/dagger/nginx@v2.4.1',
+          source: 'github.com/langri-sha/dagger/nginx@v2.5.0',
           settings: {
             context: 'apps/voice-editor',
             spec: 'apps/voice-editor/nginx.json',
