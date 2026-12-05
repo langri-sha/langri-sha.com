@@ -1736,8 +1736,8 @@ packages:
   '@posthog/browser-common@0.15.5':
     resolution: {integrity: sha512-Dvh6Tr4mHyGxHr7DYjvrJA1tdMx2Eg2SZplzTzAtslLWuU3+/AjE1xUs6EVCeEO19OPQtG7C7P18p2kSCgILUA==}
 
-  '@posthog/core@1.71.1':
-    resolution: {integrity: sha512-hkNuX/9jJXuGVcoYgBh5bCkhShY6UTavxtLmmABxwtNW1wV39JBF3TB0BUkNQdyDh3sg2CbqIW5+2DUPqaulsQ==}
+  '@posthog/core@1.71.2':
+    resolution: {integrity: sha512-qZeZj+pPRaYHO658yASl+ZkgrPWEXf7OqbIxY0wA4T1eF9b/dq7Q1+d8+KH9mIlHnnMhWOQ7tlFzch3doscMHQ==}
 
   '@posthog/types@1.428.1':
     resolution: {integrity: sha512-Aq35UVDX/fUIlsfIYtau18Rn10ZCcNy9fEwkED6GfsvCjYn+VGE1EtXj/qZN+3RmBkltBxRAzNw2XTXgxuXD7Q==}
@@ -5814,7 +5814,7 @@ snapshots:
 
   '@posthog/browser-common@0.15.5':
     dependencies:
-      '@posthog/core': 1.71.1
+      '@posthog/core': 1.71.2
       '@posthog/types': 1.428.1
       dompurify: 3.5.1
       fflate: 0.4.9
@@ -5822,7 +5822,7 @@ snapshots:
     transitivePeerDependencies:
       - preact-render-to-string
 
-  '@posthog/core@1.71.1':
+  '@posthog/core@1.71.2':
     dependencies:
       '@posthog/types': 1.428.1
 
@@ -7817,7 +7817,7 @@ snapshots:
   posthog-js@1.456.5(@types/react@19.3.3)(react@19.3.1):
     dependencies:
       '@posthog/browser-common': 0.15.5
-      '@posthog/core': 1.71.1
+      '@posthog/core': 1.71.2
       '@posthog/types': 1.428.1
       core-js: 3.51.0
       dompurify: 3.5.1
