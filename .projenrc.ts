@@ -101,7 +101,7 @@ const project = new Project({
   },
   editorConfig: {},
   eslint: {
-    ignorePatterns: ['**/next-env.d.ts', '**/renovate.d.ts', '**/swcrc.d.ts'],
+    ignorePatterns: ['**/next-env.d.ts'],
     config: [
       {
         rules: {
@@ -117,7 +117,7 @@ const project = new Project({
   lintStaged: {},
   lintSynthesized: {},
   prettier: {
-    ignorePatterns: ['*.frag', 'next-env.d.ts', 'renovate.d.ts', 'swcrc.d.ts'],
+    ignorePatterns: ['*.frag', 'next-env.d.ts'],
   },
   pnpmWorkspace: {
     packages: ['apps/*', 'packages/*'],
