@@ -8,6 +8,4 @@ node_modules/
 !/tsconfig.json
 !/license
 !/.npmignore
-/dist/
-/.tsbuild/
 !/.projenrc.ts

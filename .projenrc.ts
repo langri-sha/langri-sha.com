@@ -234,7 +234,6 @@ project.addSubproject(
     project.package?.setScript('generate-font', 'node scripts/generate.mjs')
     project.package?.setScript('build', 'node scripts/build.mjs')
     project.package?.setScript('prepare', 'pnpm run build')
-    project.gitignore.addPatterns('/dist/', '/.tsbuild/')
   },
 )
 
@@ -285,7 +284,6 @@ project.addSubproject(
     project.package?.addField('peerDependenciesMeta', {
       next: { optional: true },
     })
-    project.gitignore.addPatterns('/.tsbuild/')
   },
 )
 
@@ -318,7 +316,6 @@ project.addSubproject(
     project.package?.addField('version', '0.1.0')
     project.package?.addField('main', 'src/index.ts')
     project.package?.addField('types', 'src/index.ts')
-    project.gitignore.addPatterns('/.tsbuild/')
   },
 )
 
@@ -351,7 +348,6 @@ project.addSubproject(
     project.package?.addField('version', '0.1.0')
     project.package?.addField('main', 'src/index.ts')
     project.package?.addField('types', 'src/index.ts')
-    project.gitignore.addPatterns('/.tsbuild/')
   },
 )
 
