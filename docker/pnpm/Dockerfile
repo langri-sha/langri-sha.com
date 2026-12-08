@@ -5,7 +5,7 @@ ARG alpine_version
 FROM node:26.14.0-alpine3.24
 
 # renovate: datasource=npm depName=corepack
-ARG COREPACK_VERSION=0.36.0
+ARG COREPACK_VERSION=0.37.0
 ARG uid
 
 RUN <<EOF
