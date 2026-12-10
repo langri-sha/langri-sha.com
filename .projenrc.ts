@@ -219,7 +219,7 @@ project.addSubproject(
       copyrightYear: '2026',
       type: 'module',
       devDeps: [
-        '@fontsource/cinzel-decorative@5.3.0',
+        '@fontsource/cinzel-decorative@5.3.1',
         '@types/node@26.1.1',
         'subset-font@2.10.0',
       ],
