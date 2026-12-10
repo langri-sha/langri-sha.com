@@ -339,8 +339,8 @@ importers:
   packages/fonts:
     devDependencies:
       '@fontsource/cinzel-decorative':
-        specifier: 5.3.0
-        version: 5.3.0
+        specifier: 5.3.1
+        version: 5.3.1
       '@langri-sha/tsconfig':
         specifier: ^3.0.0
         version: 3.0.0(typescript@6.0.3)
@@ -1152,8 +1152,8 @@ packages:
     resolution: {integrity: sha512-IkO+/KEUvwbVpiURZg+P7zF74z5Jxe0UgJxVni+RtoHQ6IZieXaO02kmadomap/q+l6bc/jdPGGqTjhuZnuz1Q==}
     engines: {node: ^20.19.0 || ^22.13.0 || >=24}
 
-  '@fontsource/cinzel-decorative@5.3.0':
-    resolution: {integrity: sha512-9T6Fsv6l+5CUjvKWcTlMtkAYR/C8p2ll0bgT5krOU+DTLJRmaZYpXzcRoxPvENA6+uApa+Yyn0Ft/hdq083iVA==}
+  '@fontsource/cinzel-decorative@5.3.1':
+    resolution: {integrity: sha512-R9MzZ6rfsSAD7PEqCzSBDDMhQN1w9S1AH8mkzwDlvOmrkB/xIh+HuLWHol6rc0G9jaxMn3pM318UBl3an+FDFg==}
 
   '@humanfs/core@0.19.2':
     resolution: {integrity: sha512-UhXNm+CFMWcbChXywFwkmhqjs3PRCmcSa/hfBgLIb7oQ5HNb1wS0icWsGtSAUNgefHeI+eBrA8I1fxmbHsGdvA==}
@@ -5452,7 +5452,7 @@ snapshots:
       '@eslint/core': 1.2.1
       levn: 0.4.1
 
-  '@fontsource/cinzel-decorative@5.3.0': {}
+  '@fontsource/cinzel-decorative@5.3.1': {}
 
   '@humanfs/core@0.19.2':
     dependencies:
