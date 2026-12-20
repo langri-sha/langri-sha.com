@@ -267,7 +267,7 @@ project.addSubproject(
         'next@^16.0.0',
         'react@^19.0.0',
       ],
-      devDeps: ['@types/react@19.3.4', 'next@16.5.2'],
+      devDeps: ['@types/react@19.3.4', 'next@16.5.3'],
     },
   },
   subproject,
