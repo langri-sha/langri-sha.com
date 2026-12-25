@@ -44,13 +44,6 @@ const project = new Project({
       modules: {
         eslint: { settings: { installFlags: ['--ignore-scripts'] } },
         prettier: { settings: { installFlags: ['--ignore-scripts'] } },
-        vitest: {
-          source: 'dagger.io/js/vitest',
-          settings: {
-            packageManager: 'pnpm',
-            baseImageAddress: 'node:24-slim',
-          },
-        },
         web: {
           source: 'github.com/langri-sha/dagger/next@v2.8.1',
           settings: { app: 'apps/web', outDir: 'dist' },
