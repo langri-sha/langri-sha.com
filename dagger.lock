@@ -2,7 +2,7 @@
 # Any Dagger command may update this file; always commit it with your changes.
 # Run `dagger lock update` to refresh the pinned versions.
 [["version","2"]]
-["","git-latest",["github.com/dagger/eslint"],"refs/heads/main"]
+["","git-latest",["github.com/dagger/eslint"],"refs/tags/v0.3.0"]
 ["","git-latest",["github.com/dagger/prettier"],"refs/heads/main"]
 ["","git-latest",["github.com/dagger/vitest"],"refs/heads/main"]
 ["","git-latest",["github.com/langri-sha/dagger",["tagPrefix","actionlint"],["version","v1.10.0"]],"refs/tags/v1.10.0"]
@@ -92,7 +92,7 @@
 ["","git-latest",["github.com/langri-sha/dagger",["tagPrefix","typescript"],["version","v2.6.0"]],"refs/tags/v2.6.0"]
 ["","git-latest",["github.com/langri-sha/dagger",["tagPrefix","typescript"],["version","v2.7.0"]],"refs/tags/v2.7.0"]
 ["","git-latest",["github.com/langri-sha/dagger",["tagPrefix","typescript"],["version","v2.8.1"]],"refs/tags/v2.8.1"]
-["","git-sha",["github.com/dagger/eslint","refs/heads/main"],"35a0cc0923fdf625608afb1c2b276e00262c0f81"]
+["","git-sha",["github.com/dagger/eslint","refs/tags/v0.3.0"],"8cb42f9ed25b78147c02d65d05529c7ef418b800"]
 ["","git-sha",["github.com/dagger/prettier","refs/heads/main"],"a22d2ca5f091ab4cf72aaa3f6664cc2a991502d1"]
 ["","git-sha",["github.com/dagger/vitest","refs/heads/main"],"baffeee686a06ef42d7f2e27e5658926bcdbe3c9"]
 ["","git-sha",["github.com/langri-sha/dagger","refs/tags/v1.10.0"],"18c63d708260c18c9707b4476a1f49ebcc8760bc"]
