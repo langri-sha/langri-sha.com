@@ -42,6 +42,8 @@ const project = new Project({
     workspace: {
       ignore: ['**/.next', '**/.tsbuild', '**/.terraform'],
       modules: {
+        eslint: { settings: { installFlags: ['--ignore-scripts'] } },
+        prettier: { settings: { installFlags: ['--ignore-scripts'] } },
         vitest: {
           source: 'dagger.io/js/vitest',
           settings: {

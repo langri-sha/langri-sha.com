@@ -15,6 +15,7 @@ source = "dagger.io/js/eslint"
   [modules.eslint.settings]
   packageManager = "pnpm"
   baseImageAddress = "node:24-slim"
+  installFlags = [ "--ignore-scripts" ]
 
 [modules.prettier]
 source = "dagger.io/js/prettier"
@@ -22,6 +23,7 @@ source = "dagger.io/js/prettier"
   [modules.prettier.settings]
   packageManager = "pnpm"
   baseImageAddress = "node:24-slim"
+  installFlags = [ "--ignore-scripts" ]
 
 [modules.ci]
 source = "github.com/langri-sha/dagger/ci@v2.5.0"
