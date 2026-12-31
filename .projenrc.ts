@@ -28,7 +28,7 @@ const project = new Project({
     type: 'module',
 
     deps: ['react-dom@19.3.1', 'react@19.3.1'],
-    devDeps: ['@types/node@26.1.1'],
+    devDeps: ['@types/node@26.6.12'],
   },
   claude: {
     settings: {
@@ -215,7 +215,7 @@ project.addSubproject(
       type: 'module',
       devDeps: [
         '@fontsource/cinzel-decorative@5.3.1',
-        '@types/node@26.1.1',
+        '@types/node@26.6.12',
         'subset-font@2.10.0',
       ],
     },
